@@ -12,7 +12,7 @@
 
 ## Selected work
 - [LaLaBix case study](https://thealik.com/work/lalabix/): multi-vendor marketplace on iOS, Android and web
-- [Dubai Sold Prices](https://dubai.thealik.com): ask in English or Arabic what Dubai homes sold for, answered from 140,000+ Dubai Land Department sales. Also covers rents, gross yields and yearly prices since 2015. Questions become a checked query plan, and code calculates every number ([code](https://github.com/mralik/dubai-sold-prices) · [case study](https://thealik.com/work/dubai-sold-prices/))
+- [Dubai Sold Prices](https://dubai.thealik.com): what Dubai homes really sold and rented for, in English and Arabic, from Dubai Land Department records, including 140,000+ sales. Ask a question, check an asking price or rent, compare places on a map, or work out whether to rent or buy. It has pages for 84 areas and 970+ buildings and projects, and code calculates every number ([code](https://github.com/mralik/dubai-sold-prices) · [case study](https://thealik.com/work/dubai-sold-prices/))
 - [MiTi Bakery case study](https://thealik.com/work/miti-bakery/): online menu with one-tap WhatsApp ordering
 
 **Open to:** Senior Engineer and Tech Lead roles, Solution Architect and Forward Deployed Engineer roles, and remote contract or part-time work
